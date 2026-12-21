@@ -1,10 +1,10 @@
 # SigmaOS-pantheon
 
-No GitHub description is set; component scope remains unclassified
+Consolidated into SigmaOS-desktop-environment (archived duplicate)
 
 ## Overview
 
-`SigmaOS-pantheon` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-pantheon` — Consolidated into SigmaOS-desktop-environment (archived duplicate). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

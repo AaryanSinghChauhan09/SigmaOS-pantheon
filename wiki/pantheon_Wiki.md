@@ -1,6 +1,6 @@
 # SigmaOS-pantheon Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Consolidated into SigmaOS-desktop-environment (archived duplicate)
 
 ## Component contract
 
