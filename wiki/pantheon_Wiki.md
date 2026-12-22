@@ -4,7 +4,7 @@ Consolidated into SigmaOS-desktop-environment (archived duplicate)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-pantheon`
 - **Maturity:** Implemented
 - **Language:** rust
 
