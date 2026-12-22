@@ -3,7 +3,7 @@ name = "SigmaOS-pantheon"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS pantheon component"
+description = "Consolidated into SigmaOS-desktop-environment (archived duplicate)"
 
 [lib]
 name = "pantheon"
