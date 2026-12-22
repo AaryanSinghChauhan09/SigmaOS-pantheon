@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Consolidated into SigmaOS-desktop-environment (archived duplicate).
+- **Description:** Consolidated into SigmaOS-desktop-environment (archived duplicate)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-pantheon` · Version `0.1.0` · Kind `desktop_env` · Category `Desktop Environment`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
